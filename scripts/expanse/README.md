@@ -62,6 +62,12 @@ Two departures from plain nnU-Net, both because SegRap scans are 1024 x 1024 wit
 If training finished but test prediction did not, predict on its own (cases already done are skipped):
 `sbatch -A $EXPANSE_PROJECT --time=04:00:00 scripts/expanse/predict.sbatch 110 nnUNetTrainerNoVal_5epochs`.
 
+**Left/right check** (CPU only, a few minutes): `lr_check.sbatch` reads a model's test predictions and
+reports, for every left/right organ pair, how often the model puts it on the wrong side (`lr_check.csv`
+next to the predictions). nnU-Net's default mirroring swaps the two sides, so train SegRap with the
+`nnUNetTrainerNoVal_NoMirroring_250epochs` trainer, which turns mirroring off in training and at test time:
+`sbatch -A $EXPANSE_PROJECT scripts/expanse/lr_check.sbatch 110 nnUNetTrainerNoVal_250epochs`.
+
 ## Useful commands
 
 ```bash
