@@ -1,0 +1,60 @@
+organ,median_volume_cm3
+Brain,1367.506
+BrainStem,31.9078
+BrainStem (1),32.8018
+Chiasm,1.175
+Cochlea_L,0.1748
+Cochlea_R,0.1817
+ETbone_L,0.2108
+ETbone_R,0.206
+Esophagus,20.7962
+Eye_L,10.7489
+Eye_L (1),11.0464
+Eye_R,10.6284
+GTVnd,28.6714
+GTVp,81.4089
+Hippocampus_L,4.813
+Hippocampus_R,4.3721
+Hippocampus_R (1),4.3444
+IAC_L,0.2078
+IAC_L (1),0.2336
+IAC_R,0.1905
+Larynx,62.4071
+Larynx (1),77.5089
+Larynx_Glottic,6.0228
+Larynx_Supraglot,7.9226
+Lens_L,0.2704
+Lens_R,0.2964
+Mandible_L,45.1102
+Mandible_R,45.6892
+Mastoid_L,14.3784
+Mastoid_R,13.7825
+Mastoid_R (1),10.8498
+MiddleEar_L,1.4501
+MiddleEar_R,1.2666
+OpticNerve_L,0.7558
+OpticNerve_R,0.7953
+OralCavity,151.1114
+Parotid_L,35.1386
+Parotid_R,36.4723
+Parotid_R (1),37.9943
+PharynxConst,19.9981
+Pituitary,0.2801
+Pituitary (1),0.3005
+SpinalCord,29.1423
+Submandibular_L,9.7958
+Submandibular_L (1),10.9641
+Submandibular_R,9.3735
+TMjoint_L,3.0415
+TMjoint_L (1),1.9876
+TMjoint_R,2.8204
+TemporalLobe_L,102.3074
+TemporalLobe_R,111.9838
+Thyroid,17.7861
+Thyroid (1),25.932
+Trachea,36.9715
+TympanicCavity_L,0.6142
+TympanicCavity_L (1),0.603
+TympanicCavity_R,0.7544
+VestibulSemi_L,0.1931
+VestibulSemi_R,0.1836
