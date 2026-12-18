@@ -1,0 +1,14 @@
+[
+  {
+    "case_id": "segrap_0003",
+    "cochlea_vol_before_mm3": 25.82,
+    "cochlea_vol_after_mm3": 33.75,
+    "vol_change_pct": 30.69
+  },
+  {
+    "case_id": "segrap_0004",
+    "cochlea_vol_before_mm3": 2.8,
+    "cochlea_vol_after_mm3": 0.0,
+    "vol_change_pct": 100.0
+  }
+]

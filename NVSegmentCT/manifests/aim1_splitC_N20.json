@@ -1,0 +1,430 @@
+{
+  "preprocessed_dir": "/expanse/lustre/scratch/mjung3/temp_project/segrap_nv_project/preprocessed_v2",
+  "channel_names": [
+    "Brain",
+    "BrainStem",
+    "Chiasm",
+    "Cochlea_L",
+    "Cochlea_R",
+    "Esophagus",
+    "ETbone_L",
+    "ETbone_R",
+    "Eye_L",
+    "Eye_R",
+    "Hippocampus_L",
+    "Hippocampus_R",
+    "IAC_L",
+    "IAC_R",
+    "Larynx",
+    "Larynx_Glottic",
+    "Larynx_Supraglot",
+    "Lens_L",
+    "Lens_R",
+    "Mandible_L",
+    "Mandible_R",
+    "Mastoid_L",
+    "Mastoid_R",
+    "MiddleEar_L",
+    "MiddleEar_R",
+    "OpticNerve_L",
+    "OpticNerve_R",
+    "OralCavity",
+    "Parotid_L",
+    "Parotid_R",
+    "PharynxConst",
+    "Pituitary",
+    "SpinalCord",
+    "Submandibular_L",
+    "Submandibular_R",
+    "TemporalLobe_L",
+    "TemporalLobe_R",
+    "Thyroid",
+    "TMjoint_L",
+    "TMjoint_R",
+    "Trachea",
+    "TympanicCavity_L",
+    "TympanicCavity_R",
+    "VestibulSemi_L",
+    "VestibulSemi_R",
+    "GTVnx",
+    "GTVnd"
+  ],
+  "num_oars": 45,
+  "loss_mask": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+  ],
+  "packbits_order": "big",
+  "split": "C",
+  "budget_N": 20,
+  "expected_patients": 20,
+  "available_patients": 20,
+  "num_volumes": 40,
+  "samples": [
+    {
+      "subject_id": "0022",
+      "case_id": "segrap_0022",
+      "modality": "ncCT",
+      "image_file": "segrap_0022_ncCT.npy",
+      "masks_packed_file": "segrap_0022_masks_packed.npy",
+      "meta_file": "segrap_0022_meta.json"
+    },
+    {
+      "subject_id": "0022",
+      "case_id": "segrap_0022",
+      "modality": "ceCT",
+      "image_file": "segrap_0022_ceCT.npy",
+      "masks_packed_file": "segrap_0022_masks_packed.npy",
+      "meta_file": "segrap_0022_meta.json"
+    },
+    {
+      "subject_id": "0029",
+      "case_id": "segrap_0029",
+      "modality": "ncCT",
+      "image_file": "segrap_0029_ncCT.npy",
+      "masks_packed_file": "segrap_0029_masks_packed.npy",
+      "meta_file": "segrap_0029_meta.json"
+    },
+    {
+      "subject_id": "0029",
+      "case_id": "segrap_0029",
+      "modality": "ceCT",
+      "image_file": "segrap_0029_ceCT.npy",
+      "masks_packed_file": "segrap_0029_masks_packed.npy",
+      "meta_file": "segrap_0029_meta.json"
+    },
+    {
+      "subject_id": "0034",
+      "case_id": "segrap_0034",
+      "modality": "ncCT",
+      "image_file": "segrap_0034_ncCT.npy",
+      "masks_packed_file": "segrap_0034_masks_packed.npy",
+      "meta_file": "segrap_0034_meta.json"
+    },
+    {
+      "subject_id": "0034",
+      "case_id": "segrap_0034",
+      "modality": "ceCT",
+      "image_file": "segrap_0034_ceCT.npy",
+      "masks_packed_file": "segrap_0034_masks_packed.npy",
+      "meta_file": "segrap_0034_meta.json"
+    },
+    {
+      "subject_id": "0065",
+      "case_id": "segrap_0065",
+      "modality": "ncCT",
+      "image_file": "segrap_0065_ncCT.npy",
+      "masks_packed_file": "segrap_0065_masks_packed.npy",
+      "meta_file": "segrap_0065_meta.json"
+    },
+    {
+      "subject_id": "0065",
+      "case_id": "segrap_0065",
+      "modality": "ceCT",
+      "image_file": "segrap_0065_ceCT.npy",
+      "masks_packed_file": "segrap_0065_masks_packed.npy",
+      "meta_file": "segrap_0065_meta.json"
+    },
+    {
+      "subject_id": "0073",
+      "case_id": "segrap_0073",
+      "modality": "ncCT",
+      "image_file": "segrap_0073_ncCT.npy",
+      "masks_packed_file": "segrap_0073_masks_packed.npy",
+      "meta_file": "segrap_0073_meta.json"
+    },
+    {
+      "subject_id": "0073",
+      "case_id": "segrap_0073",
+      "modality": "ceCT",
+      "image_file": "segrap_0073_ceCT.npy",
+      "masks_packed_file": "segrap_0073_masks_packed.npy",
+      "meta_file": "segrap_0073_meta.json"
+    },
+    {
+      "subject_id": "0010",
+      "case_id": "segrap_0010",
+      "modality": "ncCT",
+      "image_file": "segrap_0010_ncCT.npy",
+      "masks_packed_file": "segrap_0010_masks_packed.npy",
+      "meta_file": "segrap_0010_meta.json"
+    },
+    {
+      "subject_id": "0010",
+      "case_id": "segrap_0010",
+      "modality": "ceCT",
+      "image_file": "segrap_0010_ceCT.npy",
+      "masks_packed_file": "segrap_0010_masks_packed.npy",
+      "meta_file": "segrap_0010_meta.json"
+    },
+    {
+      "subject_id": "0017",
+      "case_id": "segrap_0017",
+      "modality": "ncCT",
+      "image_file": "segrap_0017_ncCT.npy",
+      "masks_packed_file": "segrap_0017_masks_packed.npy",
+      "meta_file": "segrap_0017_meta.json"
+    },
+    {
+      "subject_id": "0017",
+      "case_id": "segrap_0017",
+      "modality": "ceCT",
+      "image_file": "segrap_0017_ceCT.npy",
+      "masks_packed_file": "segrap_0017_masks_packed.npy",
+      "meta_file": "segrap_0017_meta.json"
+    },
+    {
+      "subject_id": "0040",
+      "case_id": "segrap_0040",
+      "modality": "ncCT",
+      "image_file": "segrap_0040_ncCT.npy",
+      "masks_packed_file": "segrap_0040_masks_packed.npy",
+      "meta_file": "segrap_0040_meta.json"
+    },
+    {
+      "subject_id": "0040",
+      "case_id": "segrap_0040",
+      "modality": "ceCT",
+      "image_file": "segrap_0040_ceCT.npy",
+      "masks_packed_file": "segrap_0040_masks_packed.npy",
+      "meta_file": "segrap_0040_meta.json"
+    },
+    {
+      "subject_id": "0059",
+      "case_id": "segrap_0059",
+      "modality": "ncCT",
+      "image_file": "segrap_0059_ncCT.npy",
+      "masks_packed_file": "segrap_0059_masks_packed.npy",
+      "meta_file": "segrap_0059_meta.json"
+    },
+    {
+      "subject_id": "0059",
+      "case_id": "segrap_0059",
+      "modality": "ceCT",
+      "image_file": "segrap_0059_ceCT.npy",
+      "masks_packed_file": "segrap_0059_masks_packed.npy",
+      "meta_file": "segrap_0059_meta.json"
+    },
+    {
+      "subject_id": "0113",
+      "case_id": "segrap_0113",
+      "modality": "ncCT",
+      "image_file": "segrap_0113_ncCT.npy",
+      "masks_packed_file": "segrap_0113_masks_packed.npy",
+      "meta_file": "segrap_0113_meta.json"
+    },
+    {
+      "subject_id": "0113",
+      "case_id": "segrap_0113",
+      "modality": "ceCT",
+      "image_file": "segrap_0113_ceCT.npy",
+      "masks_packed_file": "segrap_0113_masks_packed.npy",
+      "meta_file": "segrap_0113_meta.json"
+    },
+    {
+      "subject_id": "0001",
+      "case_id": "segrap_0001",
+      "modality": "ncCT",
+      "image_file": "segrap_0001_ncCT.npy",
+      "masks_packed_file": "segrap_0001_masks_packed.npy",
+      "meta_file": "segrap_0001_meta.json"
+    },
+    {
+      "subject_id": "0001",
+      "case_id": "segrap_0001",
+      "modality": "ceCT",
+      "image_file": "segrap_0001_ceCT.npy",
+      "masks_packed_file": "segrap_0001_masks_packed.npy",
+      "meta_file": "segrap_0001_meta.json"
+    },
+    {
+      "subject_id": "0013",
+      "case_id": "segrap_0013",
+      "modality": "ncCT",
+      "image_file": "segrap_0013_ncCT.npy",
+      "masks_packed_file": "segrap_0013_masks_packed.npy",
+      "meta_file": "segrap_0013_meta.json"
+    },
+    {
+      "subject_id": "0013",
+      "case_id": "segrap_0013",
+      "modality": "ceCT",
+      "image_file": "segrap_0013_ceCT.npy",
+      "masks_packed_file": "segrap_0013_masks_packed.npy",
+      "meta_file": "segrap_0013_meta.json"
+    },
+    {
+      "subject_id": "0023",
+      "case_id": "segrap_0023",
+      "modality": "ncCT",
+      "image_file": "segrap_0023_ncCT.npy",
+      "masks_packed_file": "segrap_0023_masks_packed.npy",
+      "meta_file": "segrap_0023_meta.json"
+    },
+    {
+      "subject_id": "0023",
+      "case_id": "segrap_0023",
+      "modality": "ceCT",
+      "image_file": "segrap_0023_ceCT.npy",
+      "masks_packed_file": "segrap_0023_masks_packed.npy",
+      "meta_file": "segrap_0023_meta.json"
+    },
+    {
+      "subject_id": "0047",
+      "case_id": "segrap_0047",
+      "modality": "ncCT",
+      "image_file": "segrap_0047_ncCT.npy",
+      "masks_packed_file": "segrap_0047_masks_packed.npy",
+      "meta_file": "segrap_0047_meta.json"
+    },
+    {
+      "subject_id": "0047",
+      "case_id": "segrap_0047",
+      "modality": "ceCT",
+      "image_file": "segrap_0047_ceCT.npy",
+      "masks_packed_file": "segrap_0047_masks_packed.npy",
+      "meta_file": "segrap_0047_meta.json"
+    },
+    {
+      "subject_id": "0060",
+      "case_id": "segrap_0060",
+      "modality": "ncCT",
+      "image_file": "segrap_0060_ncCT.npy",
+      "masks_packed_file": "segrap_0060_masks_packed.npy",
+      "meta_file": "segrap_0060_meta.json"
+    },
+    {
+      "subject_id": "0060",
+      "case_id": "segrap_0060",
+      "modality": "ceCT",
+      "image_file": "segrap_0060_ceCT.npy",
+      "masks_packed_file": "segrap_0060_masks_packed.npy",
+      "meta_file": "segrap_0060_meta.json"
+    },
+    {
+      "subject_id": "0067",
+      "case_id": "segrap_0067",
+      "modality": "ncCT",
+      "image_file": "segrap_0067_ncCT.npy",
+      "masks_packed_file": "segrap_0067_masks_packed.npy",
+      "meta_file": "segrap_0067_meta.json"
+    },
+    {
+      "subject_id": "0067",
+      "case_id": "segrap_0067",
+      "modality": "ceCT",
+      "image_file": "segrap_0067_ceCT.npy",
+      "masks_packed_file": "segrap_0067_masks_packed.npy",
+      "meta_file": "segrap_0067_meta.json"
+    },
+    {
+      "subject_id": "0072",
+      "case_id": "segrap_0072",
+      "modality": "ncCT",
+      "image_file": "segrap_0072_ncCT.npy",
+      "masks_packed_file": "segrap_0072_masks_packed.npy",
+      "meta_file": "segrap_0072_meta.json"
+    },
+    {
+      "subject_id": "0072",
+      "case_id": "segrap_0072",
+      "modality": "ceCT",
+      "image_file": "segrap_0072_ceCT.npy",
+      "masks_packed_file": "segrap_0072_masks_packed.npy",
+      "meta_file": "segrap_0072_meta.json"
+    },
+    {
+      "subject_id": "0078",
+      "case_id": "segrap_0078",
+      "modality": "ncCT",
+      "image_file": "segrap_0078_ncCT.npy",
+      "masks_packed_file": "segrap_0078_masks_packed.npy",
+      "meta_file": "segrap_0078_meta.json"
+    },
+    {
+      "subject_id": "0078",
+      "case_id": "segrap_0078",
+      "modality": "ceCT",
+      "image_file": "segrap_0078_ceCT.npy",
+      "masks_packed_file": "segrap_0078_masks_packed.npy",
+      "meta_file": "segrap_0078_meta.json"
+    },
+    {
+      "subject_id": "0111",
+      "case_id": "segrap_0111",
+      "modality": "ncCT",
+      "image_file": "segrap_0111_ncCT.npy",
+      "masks_packed_file": "segrap_0111_masks_packed.npy",
+      "meta_file": "segrap_0111_meta.json"
+    },
+    {
+      "subject_id": "0111",
+      "case_id": "segrap_0111",
+      "modality": "ceCT",
+      "image_file": "segrap_0111_ceCT.npy",
+      "masks_packed_file": "segrap_0111_masks_packed.npy",
+      "meta_file": "segrap_0111_meta.json"
+    },
+    {
+      "subject_id": "0114",
+      "case_id": "segrap_0114",
+      "modality": "ncCT",
+      "image_file": "segrap_0114_ncCT.npy",
+      "masks_packed_file": "segrap_0114_masks_packed.npy",
+      "meta_file": "segrap_0114_meta.json"
+    },
+    {
+      "subject_id": "0114",
+      "case_id": "segrap_0114",
+      "modality": "ceCT",
+      "image_file": "segrap_0114_ceCT.npy",
+      "masks_packed_file": "segrap_0114_masks_packed.npy",
+      "meta_file": "segrap_0114_meta.json"
+    }
+  ]
+}

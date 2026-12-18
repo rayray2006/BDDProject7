@@ -22,7 +22,12 @@ else:
     SCRATCH_ROOT = PERSISTENT_ROOT / "tmp_scratch" / f"job_{SLURM_JOB_ID}"
 
 # 3. Directory Hierarchy
-RAW_DATA_DIR = Path(os.getenv("SEGRAP_RAW_DIR", BASE_REPO_DIR / "data"))
+RAW_DATA_DIR = Path(
+    os.getenv(
+        "SEGRAP_RAW_DIR",
+        "/expanse/lustre/projects/jhu159/rmundra/SegRap2023_Training_Set_120cases",
+    )
+)
 PREPROCESSED_LUSTRE_DIR = PERSISTENT_ROOT / "preprocessed_2ch"
 MANIFEST_DIR = PERSISTENT_ROOT / "manifests"
 CHECKPOINT_DIR = PERSISTENT_ROOT / "checkpoints"
@@ -33,7 +38,6 @@ CLASS_MAP_PATH = BASE_REPO_DIR / "configs" / "class_mapping.json"
 STAGED_DATA_DIR = SCRATCH_ROOT / "preprocessed_2ch"
 
 for directory in [
-    RAW_DATA_DIR,
     PREPROCESSED_LUSTRE_DIR,
     MANIFEST_DIR,
     CHECKPOINT_DIR,
